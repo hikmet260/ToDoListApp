@@ -11,7 +11,7 @@ import 'package:todo_list_app/main.dart';
 void main() {
   testWidgets('renders Todo app', (WidgetTester tester) async {
     await tester.pumpWidget(const App());
-    expect(find.text('Todo'), findsOneWidget);
+    expect(find.text('Todos'), findsOneWidget);
   });
 }
 
